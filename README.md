@@ -3,7 +3,7 @@
 **Can AI predict how real consumers feel?**
 
 Final project for Applied Generative AI (Columbia SPS).
-Team: Victoria Holdsworth, Sophie Hajjar, Maria Elias, Afeefah Moazzam.
+Team: Victoria Holdsworth, Sophie Hajjar, Maria Elias.
 
 ## What this project does
 
