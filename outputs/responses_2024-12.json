@@ -14,7 +14,7 @@
     "BUS12": "uncertain",
     "BUS5": "uncertain",
     "DUR": "bad",
-    "reasoning": "My small raise roughly keeps up with what groceries and rent cost, so my finances feel about the same as last year. I don't follow economic news closely, so I'm not sure where the country is headed, and with prices still high, this isn't a great time to buy big things."
+    "reasoning": "I got a small raise, but groceries, rent, and everything else still cost a lot, so my finances feel about the same and I'm just managing. I don't follow economic news closely, and with the new administration coming in and tariffs on the table, I'm not sure what the next year looks like for the country, so I don't think it's a great time to buy big things."
   },
   {
     "age": 27,
@@ -31,7 +31,7 @@
     "BUS12": "uncertain",
     "BUS5": "uncertain",
     "DUR": "bad",
-    "reasoning": "My own finances are stable and I'm saving a little each month, but nothing major has changed for me in the past year. I follow the economy closely, so I see mixed signals: inflation is cooling and jobs are fine, but new tariffs and high prices make me unsure about the coming year and the next five years, and I think big household purchases cost too much right now."
+    "reasoning": "My own finances have been steady, with a small amount saved each month and no big changes, so I'd say things are about the same. Nationally, I'm unsure what the new administration's tariffs and tax plans will do, and with prices still high and tariffs possibly pushing up goods, I don't think it's a great time to buy major household items."
   },
   {
     "age": 31,
@@ -44,11 +44,11 @@
     "recent_finances": "stable, nothing has really changed",
     "assets": "renter, no investments",
     "PAGO": "same",
-    "PEXP": "better",
+    "PEXP": "same",
     "BUS12": "good",
-    "BUS5": "uncertain",
+    "BUS5": "good",
     "DUR": "uncertain",
-    "reasoning": "My own finances haven't really changed in the past year, and with the new administration promising tax cuts and less regulation, I expect things to improve a bit. Prices are still high and tariffs worry me, so I'm not sure about the longer-term outlook or whether now is a good time to buy big household items."
+    "reasoning": "My finances haven't really changed in the past year, so I'd say we're about the same and expect that to hold. With the new administration coming in on tax cuts and less regulation, I'm fairly hopeful about the economy, but prices are still high and the tariff talk makes big purchases hard to call."
   },
   {
     "age": 35,
@@ -65,7 +65,7 @@
     "BUS12": "uncertain",
     "BUS5": "uncertain",
     "DUR": "uncertain",
-    "reasoning": "I've picked up a lot of overtime this year, so my household is doing better than last year, but I don't follow economic news closely and I'm not sure where things are headed. Prices still feel high for groceries and everything else, so I'd call big purchases a toss-up."
+    "reasoning": "I've picked up a lot of overtime this year, so my own finances are better than last year, but I expect things to level off next year. I don't follow the economy closely, so I'm not sure how the country will do, and prices still feel high even though I'm doing okay."
   },
   {
     "age": 38,
@@ -78,11 +78,11 @@
     "recent_finances": "struggling with rent and groceries",
     "assets": "renter, no investments",
     "PAGO": "worse",
-    "PEXP": "same",
+    "PEXP": "better",
     "BUS12": "good",
-    "BUS5": "good",
+    "BUS5": "uncertain",
     "DUR": "bad",
-    "reasoning": "Rent and groceries cost a lot more than they did a year ago, and my paycheck hasn't kept up, so I'm worse off. I feel better about where the country is headed with the new administration in, but I don't expect my own situation to change much in the next year."
+    "reasoning": "Rent and groceries cost more than they did a year ago, so I feel like I'm falling behind, but I expect things to pick up with the new administration's tax cuts. I don't follow the economic news much, so I'm not sure what the next five years will bring, and with money this tight, it doesn't seem like a good time to buy big household items."
   },
   {
     "age": 41,
@@ -94,12 +94,12 @@
     "news_attention": "high",
     "recent_finances": "comfortable, but worried about layoffs at work",
     "assets": "homeowner, stocks and 401(k)",
-    "PAGO": "better",
+    "PAGO": "same",
     "PEXP": "same",
     "BUS12": "uncertain",
     "BUS5": "uncertain",
-    "DUR": "uncertain",
-    "reasoning": "My 401(k) and stocks are up from a year ago, so I feel better off, but I'm worried about layoffs at my company and about tariffs and what the new administration will do, so I don't expect much change ahead. Prices for everyday things still feel high, so I'm not sure whether this is a good time to buy big household items."
+    "DUR": "bad",
+    "reasoning": "My own finances are steady and my 401(k) and stocks have done well, but prices are still high and I'm worried about layoffs at work. New tariffs could push up what appliances and furniture cost, so I'm unsure about the next year or five."
   },
   {
     "age": 44,
@@ -111,12 +111,12 @@
     "news_attention": "medium",
     "recent_finances": "stable, fuel costs matter a lot to you",
     "assets": "homeowner, no investments",
-    "PAGO": "same",
-    "PEXP": "better",
+    "PAGO": "better",
+    "PEXP": "same",
     "BUS12": "good",
-    "BUS5": "uncertain",
+    "BUS5": "good",
     "DUR": "uncertain",
-    "reasoning": "We're making about what we were last year and nothing big has changed, though groceries and insurance still hurt. Gas is cheaper, and with the new administration promising tax cuts and less regulation, I expect things to get a little better. I'm not sure about the long run, and with tariffs coming and prices still high, this doesn't feel like a clearly good or bad time to buy big items."
+    "reasoning": "Gas is around $3 now, down from last year, and that really helps someone who drives for a living, so I'm a bit better off on fuel even though my income is steady. The incoming administration's tax cuts and lighter regulation make me expect decent times ahead, though I'm not sure about the tariffs. Prices for furniture and appliances are still high, and tariffs could push them up, so I'd call buying big household items uncertain."
   },
   {
     "age": 47,
@@ -133,7 +133,7 @@
     "BUS12": "uncertain",
     "BUS5": "uncertain",
     "DUR": "bad",
-    "reasoning": "My salary went up a little, but groceries, rent, and insurance still cost much more than a few years ago, so I'd call my situation about the same. With tariffs proposed and a new administration coming in, the national outlook feels unsettled, and high prices make big purchases feel like a bad time."
+    "reasoning": "My own finances are stable with a small raise, but groceries, rent, and insurance still cost much more than a few years ago. I follow the news closely, so I'm unsure what the incoming administration's tariffs and tax changes will do to the broader economy, and high prices and mortgage rates make big purchases feel like a bad time."
   },
   {
     "age": 50,
@@ -150,7 +150,7 @@
     "BUS12": "bad",
     "BUS5": "uncertain",
     "DUR": "bad",
-    "reasoning": "Groceries, rent, and insurance keep going up faster than my pay, so I feel worse off than last year, though I don't expect much to change in the next year. I don't follow the economy closely, but with a new administration coming in and talk of tariffs, I'm not sure what the country will look like in five years."
+    "reasoning": "Groceries, rent, and insurance keep climbing, and my paycheck doesn't stretch like it used to, so I feel worse off than last year. I don't expect much change in the next year, and with the new tariff talk I'd guess the country is in for bumpy times. I'm not sure about the next five years, and big household purchases feel out of reach right now."
   },
   {
     "age": 53,
@@ -166,8 +166,8 @@
     "PEXP": "better",
     "BUS12": "good",
     "BUS5": "good",
-    "DUR": "uncertain",
-    "reasoning": "My business is busy and my stock portfolio has done well, so my finances are better than a year ago and I expect that to continue. I'm optimistic about the next few years under the new administration's tax and regulation plans, but the proposed tariffs could raise what I pay for household goods, so I'm not sure about buying big items right now."
+    "DUR": "good",
+    "reasoning": "My practice is busy and my stock portfolio has done well this year, so I'm doing better than a year ago and expect that to continue. With the new administration promising tax cuts and less regulation, I expect good times ahead, and I think it's a fine time to buy household items even with prices still high."
   },
   {
     "age": 56,
@@ -184,7 +184,7 @@
     "BUS12": "uncertain",
     "BUS5": "uncertain",
     "DUR": "bad",
-    "reasoning": "Our finances haven't changed much, with steady work and no big shifts, so things feel about the same. Prices still feel high on groceries and insurance, and I don't follow the news closely enough to know where the country is headed, so I'm unsure about the economy."
+    "reasoning": "My work and bills have stayed about the same over the past year, so I don't feel better or worse off, and I don't follow the economy closely enough to predict big changes. Prices for groceries and insurance are still high, so I think it's a bad time to buy big household items."
   },
   {
     "age": 59,
@@ -197,11 +197,11 @@
     "recent_finances": "stable, but the plant cut some shifts",
     "assets": "homeowner, has a 401(k)",
     "PAGO": "same",
-    "PEXP": "same",
+    "PEXP": "better",
     "BUS12": "good",
-    "BUS5": "uncertain",
+    "BUS5": "good",
     "DUR": "bad",
-    "reasoning": "Our bills are manageable and the 401(k) is holding up, but the plant cut some shifts, so I'm not sure we're better off than last year. I'm hopeful about the new administration's tax cuts, but tariffs and high prices make me unsure about the next five years and whether now is a good time to buy big items."
+    "reasoning": "My paycheck is steady and the bills are manageable, though the plant cutting some shifts makes me a little cautious. I'm hopeful the new administration's tax cuts and less regulation will help businesses and families, but prices for groceries and everything else still feel high, so this isn't a great time to buy big things."
   },
   {
     "age": 62,
@@ -214,11 +214,11 @@
     "recent_finances": "comfortable, planning to retire soon",
     "assets": "homeowner, stocks and 401(k)",
     "PAGO": "better",
-    "PEXP": "better",
+    "PEXP": "same",
     "BUS12": "good",
-    "BUS5": "uncertain",
+    "BUS5": "good",
     "DUR": "uncertain",
-    "reasoning": "My 401(k) and stocks have grown with the market, and I'm comfortable, so I feel better off than last year and expect that to continue with the new administration's tax and regulation plans. Tariffs and high rates keep me unsure about the longer run and about whether big purchases will get more expensive."
+    "reasoning": "The stock market and my 401(k) have done well, and my income is steady, so I feel better off than last year, and I expect things to stay about the same as I near retirement. I'm optimistic about the economy with the incoming administration's tax cuts and deregulation, but tariffs could push up prices on household goods, so I'm not sure it's a good time to buy big items."
   },
   {
     "age": 65,
@@ -232,10 +232,10 @@
     "assets": "homeowner, no investments",
     "PAGO": "same",
     "PEXP": "same",
-    "BUS12": "bad",
+    "BUS12": "uncertain",
     "BUS5": "uncertain",
     "DUR": "bad",
-    "reasoning": "On a fixed Social Security income, my day-to-day costs for groceries, rent, and insurance are still high, but nothing has changed much from a year ago, so I'd say about the same. With the new administration's tariffs and the prices I'm paying, I expect rough times ahead, and I'm not sure about the long run, so buying big household items seems like a bad time to me."
+    "reasoning": "My Social Security check covers about the same as last year, but groceries, rent, and insurance still cost a lot, so I'm careful with money and don't expect big changes soon. I'm not sure what the new administration's tariffs will do to prices, and with mortgage rates near 7% and prices still high, this doesn't seem like a good time to buy big household items."
   },
   {
     "age": 68,
@@ -251,8 +251,8 @@
     "PEXP": "same",
     "BUS12": "uncertain",
     "BUS5": "uncertain",
-    "DUR": "bad",
-    "reasoning": "Our pension and savings are steady, and the stock gains are offset by grocery, insurance, and rent costs, so nothing has changed much for us. With the new tariffs and a new administration coming in, I'm not sure what the next year or five years will bring, and with prices still high I'd think twice about big purchases."
+    "DUR": "uncertain",
+    "reasoning": "My pension is steady and the stock market has helped my savings, but grocery, insurance, and rent costs are still well above where they were, so my own finances feel about the same. With the new administration's tariff proposals and the Fed slowing its rate cuts, I can't tell which way the country is headed, so I'm uncertain on the broader outlook and on whether now is a good time to buy big household items."
   },
   {
     "age": 71,
@@ -269,7 +269,7 @@
     "BUS12": "good",
     "BUS5": "uncertain",
     "DUR": "bad",
-    "reasoning": "Groceries, rent, and insurance still cost a lot more than they did a few years ago, and my Social Security doesn't stretch as far, so things feel tighter than last year. I'm hoping the new administration helps the country, but I don't follow the news closely, so I'm not sure about the long run."
+    "reasoning": "Groceries, rent, and insurance cost much more than a few years ago, and living on Social Security leaves little room, so I feel somewhat worse off and expect things to stay about the same. I'm hopeful about the economy for the next year with the new administration, but I'm not sure about the long run, and I'd guess tariffs and high prices make big household purchases a bad time to buy."
   },
   {
     "age": 74,
@@ -285,8 +285,8 @@
     "PEXP": "same",
     "BUS12": "bad",
     "BUS5": "uncertain",
-    "DUR": "good",
-    "reasoning": "My stock portfolio has done well this past year, so we're better off, and I expect things to hold steady for us. I'm worried about the tariffs and the new administration's direction for the country, so I expect rough going nationally, but I'm not sure how the next five years will turn out."
+    "DUR": "bad",
+    "reasoning": "My portfolio did well this past year, so we're better off, but I expect things to level out. I follow the news closely and worry that the proposed tariffs will push prices up on goods like appliances, and I'm not confident about the next few years."
   },
   {
     "age": 25,
@@ -303,7 +303,7 @@
     "BUS12": "uncertain",
     "BUS5": "uncertain",
     "DUR": "bad",
-    "reasoning": "My money's about the same as last year. Rent and groceries are still high on my part-time pay with student loans, so I'm not sure things will get better or worse, and buying furniture or appliances right now doesn't fit my budget."
+    "reasoning": "Money is still tight with student loans and rent, and groceries and rent cost much more than before, but my situation hasn't changed much from last year. I'm not sure what the new administration's tariffs and tax plans will do, so I don't see the next year or five clearly, and furniture and appliances feel expensive right now."
   },
   {
     "age": 33,
@@ -320,7 +320,7 @@
     "BUS12": "uncertain",
     "BUS5": "uncertain",
     "DUR": "uncertain",
-    "reasoning": "Sales at the restaurant are holding up okay, but my costs keep going up, so I'm about where I was a year ago. With the tariff talk and the new administration, I don't really know which way things will go, so I'm not sure about the economy either way."
+    "reasoning": "Sales at the restaurant are holding up, but my costs keep climbing, so I'm about where I was a year ago. With new tariffs and a new administration coming in, I can't tell which way business conditions will go."
   },
   {
     "age": 46,
@@ -335,8 +335,8 @@
     "PAGO": "worse",
     "PEXP": "better",
     "BUS12": "good",
-    "BUS5": "uncertain",
+    "BUS5": "good",
     "DUR": "bad",
-    "reasoning": "I lost my job a few months ago and have been living off my savings, so I'm clearly worse off than last year. I expect things to improve once I find work, and with the new administration coming in, the economy looks okay to me overall, though I'm not sure about the long run."
+    "reasoning": "I lost my job a few months ago and have been living on my savings, so I'm worse off than last year, but I hope to find work and things improve once the new administration gets going. Big purchases are out of reach when I'm not earning, so it's a bad time for me to buy major household items."
   }
 ]

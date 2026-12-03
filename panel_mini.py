@@ -18,7 +18,7 @@ load_dotenv()  # reads ANTHROPIC_API_KEY from the .env file
 client = Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
 
 MODEL = "claude-haiku-5-5"  # cheap and fast for testing
-MONTH = "2024-12"           # the month to run: "2025-04" or "2024-12"
+MONTH = "2025-04"           # the month to run: "2025-04" or "2024-12"
 
 OUTPUT_DIR = Path("outputs")
 OUTPUT_DIR.mkdir(exist_ok=True)
