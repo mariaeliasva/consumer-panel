@@ -18,17 +18,22 @@ load_dotenv()  # reads ANTHROPIC_API_KEY from the .env file
 client = Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
 
 MODEL = "claude-haiku-5-5"  # cheap and fast for testing
-MONTH = "2025-04"           # the month you are testing (only used for file names)
-REAL_INDEX = 52.2           # put the real Michigan ICS value for MONTH here, e.g. 52.2
+MONTH = "2024-12"           # the month to run: "2025-04" or "2024-12"
 
 OUTPUT_DIR = Path("outputs")
 OUTPUT_DIR.mkdir(exist_ok=True)
 
 # ---------------------------------------------------------------------------
-# 1. News summary for the month (write it by hand for now; GDELT comes later).
+# 1. Real Michigan ICS and a news summary for each month.
 #    Do NOT mention the month or the year, so the model cannot "remember" results.
 # ---------------------------------------------------------------------------
-NEWS_SUMMARY = """
+REAL_INDEXES = {
+    "2025-04": 52.2,
+    "2024-12": 74.0,
+}
+
+NEWS_SUMMARIES = {
+    "2025-04": """
 - The government announced sweeping new tariffs on imports from most countries,
   including very high tariffs on goods from China.
 - Stock markets fell sharply for several days, then partly recovered after some
@@ -39,32 +44,67 @@ NEWS_SUMMARY = """
   uncertainty about trade policy.
 - Egg and grocery prices remained high, and many households worried about
   their budgets.
-"""
+""",
+    "2024-12": """
+- Inflation has cooled a lot from its peak and is now running a little under 3% a year,
+  although prices for groceries, rent and insurance remain much higher than a few years ago.
+- The unemployment rate is low, around 4%, and employers are still adding jobs.
+- The Federal Reserve cut interest rates again, but signaled it may cut more slowly next year.
+- The stock market is near record highs after a strong year.
+- Gas prices are lower than last year, around $3 a gallon in much of the country.
+- Mortgage rates are still high, close to 7%, so buying a home remains expensive.
+- A new administration is about to take office and has promised tax cuts and less
+  regulation, but also proposed new tariffs on imports from Canada, Mexico and China.
+""",
+}
+
+REAL_INDEX = REAL_INDEXES[MONTH]
+NEWS_SUMMARY = NEWS_SUMMARIES[MONTH]
 
 # ---------------------------------------------------------------------------
 # 2. Personas (20 hand-made, varied profiles; Census data comes later)
 # ---------------------------------------------------------------------------
 PERSONAS = [
-    {"age": 22, "income": 28000, "region": "West", "occupation": "barista", "education": "some college"},
-    {"age": 27, "income": 65000, "region": "Northeast", "occupation": "software developer", "education": "bachelor's"},
-    {"age": 31, "income": 42000, "region": "South", "occupation": "retail store manager", "education": "high school"},
-    {"age": 35, "income": 95000, "region": "Midwest", "occupation": "nurse", "education": "bachelor's"},
-    {"age": 38, "income": 31000, "region": "South", "occupation": "warehouse worker", "education": "high school"},
-    {"age": 41, "income": 140000, "region": "West", "occupation": "marketing director", "education": "master's"},
-    {"age": 44, "income": 52000, "region": "Midwest", "occupation": "truck driver", "education": "high school"},
-    {"age": 47, "income": 78000, "region": "Northeast", "occupation": "public school teacher", "education": "master's"},
-    {"age": 50, "income": 36000, "region": "South", "occupation": "home health aide", "education": "high school"},
-    {"age": 53, "income": 210000, "region": "Northeast", "occupation": "lawyer", "education": "professional degree"},
-    {"age": 56, "income": 60000, "region": "West", "occupation": "electrician", "education": "trade school"},
-    {"age": 59, "income": 47000, "region": "Midwest", "occupation": "factory supervisor", "education": "high school"},
-    {"age": 62, "income": 88000, "region": "South", "occupation": "accountant", "education": "bachelor's"},
-    {"age": 65, "income": 30000, "region": "Midwest", "occupation": "retired (Social Security)", "education": "high school"},
-    {"age": 68, "income": 72000, "region": "West", "occupation": "retired engineer", "education": "bachelor's"},
-    {"age": 71, "income": 25000, "region": "South", "occupation": "retired cashier", "education": "high school"},
-    {"age": 74, "income": 110000, "region": "Northeast", "occupation": "retired physician", "education": "professional degree"},
-    {"age": 25, "income": 19000, "region": "Northeast", "occupation": "part-time student worker", "education": "some college"},
-    {"age": 33, "income": 58000, "region": "West", "occupation": "small business owner (restaurant)", "education": "some college"},
-    {"age": 46, "income": 0, "region": "South", "occupation": "unemployed, looking for work", "education": "high school"},
+    {"age": 22, "income": 28000, "region": "West", "occupation": "barista", "education": "some college",
+     "politics": "Democrat", "news_attention": "low", "recent_finances": "tight but managing, got a small raise this year", "assets": "renter, no investments"},
+    {"age": 27, "income": 65000, "region": "Northeast", "occupation": "software developer", "education": "bachelor's",
+     "politics": "Independent", "news_attention": "high", "recent_finances": "stable, saving a little each month", "assets": "renter, has a 401(k)"},
+    {"age": 31, "income": 42000, "region": "South", "occupation": "retail store manager", "education": "high school",
+     "politics": "Republican", "news_attention": "medium", "recent_finances": "stable, nothing has really changed", "assets": "renter, no investments"},
+    {"age": 35, "income": 95000, "region": "Midwest", "occupation": "nurse", "education": "bachelor's",
+     "politics": "Independent", "news_attention": "low", "recent_finances": "doing well, lots of overtime this year", "assets": "homeowner, has a 401(k)"},
+    {"age": 38, "income": 31000, "region": "South", "occupation": "warehouse worker", "education": "high school",
+     "politics": "Republican", "news_attention": "low", "recent_finances": "struggling with rent and groceries", "assets": "renter, no investments"},
+    {"age": 41, "income": 140000, "region": "West", "occupation": "marketing director", "education": "master's",
+     "politics": "Democrat", "news_attention": "high", "recent_finances": "comfortable, but worried about layoffs at work", "assets": "homeowner, stocks and 401(k)"},
+    {"age": 44, "income": 52000, "region": "Midwest", "occupation": "truck driver", "education": "high school",
+     "politics": "Republican", "news_attention": "medium", "recent_finances": "stable, fuel costs matter a lot to you", "assets": "homeowner, no investments"},
+    {"age": 47, "income": 78000, "region": "Northeast", "occupation": "public school teacher", "education": "master's",
+     "politics": "Democrat", "news_attention": "high", "recent_finances": "stable, small yearly raise", "assets": "homeowner, has a pension"},
+    {"age": 50, "income": 36000, "region": "South", "occupation": "home health aide", "education": "high school",
+     "politics": "Democrat", "news_attention": "low", "recent_finances": "tight, prices keep going up", "assets": "renter, no investments"},
+    {"age": 53, "income": 210000, "region": "Northeast", "occupation": "lawyer", "education": "professional degree",
+     "politics": "Republican", "news_attention": "high", "recent_finances": "doing well, business is busy", "assets": "homeowner, large stock portfolio"},
+    {"age": 56, "income": 60000, "region": "West", "occupation": "electrician", "education": "trade school",
+     "politics": "Independent", "news_attention": "low", "recent_finances": "steady work, nothing has changed", "assets": "homeowner, small 401(k)"},
+    {"age": 59, "income": 47000, "region": "Midwest", "occupation": "factory supervisor", "education": "high school",
+     "politics": "Republican", "news_attention": "medium", "recent_finances": "stable, but the plant cut some shifts", "assets": "homeowner, has a 401(k)"},
+    {"age": 62, "income": 88000, "region": "South", "occupation": "accountant", "education": "bachelor's",
+     "politics": "Republican", "news_attention": "high", "recent_finances": "comfortable, planning to retire soon", "assets": "homeowner, stocks and 401(k)"},
+    {"age": 65, "income": 30000, "region": "Midwest", "occupation": "retired (Social Security)", "education": "high school",
+     "politics": "Democrat", "news_attention": "medium", "recent_finances": "fixed income, careful with spending", "assets": "homeowner, no investments"},
+    {"age": 68, "income": 72000, "region": "West", "occupation": "retired engineer", "education": "bachelor's",
+     "politics": "Independent", "news_attention": "high", "recent_finances": "comfortable pension, stable", "assets": "homeowner, retirement savings in stocks"},
+    {"age": 71, "income": 25000, "region": "South", "occupation": "retired cashier", "education": "high school",
+     "politics": "Republican", "news_attention": "low", "recent_finances": "tight, depends on Social Security", "assets": "renter, no investments"},
+    {"age": 74, "income": 110000, "region": "Northeast", "occupation": "retired physician", "education": "professional degree",
+     "politics": "Democrat", "news_attention": "high", "recent_finances": "very comfortable", "assets": "homeowner, large stock portfolio"},
+    {"age": 25, "income": 19000, "region": "Northeast", "occupation": "part-time student worker", "education": "some college",
+     "politics": "Democrat", "news_attention": "medium", "recent_finances": "tight, student loans", "assets": "renter, no investments"},
+    {"age": 33, "income": 58000, "region": "West", "occupation": "small business owner (restaurant)", "education": "some college",
+     "politics": "Independent", "news_attention": "medium", "recent_finances": "sales are okay, costs went up", "assets": "renter, some savings"},
+    {"age": 46, "income": 0, "region": "South", "occupation": "unemployed, looking for work", "education": "high school",
+     "politics": "Republican", "news_attention": "low", "recent_finances": "lost job a few months ago, living on savings", "assets": "renter, no investments"},
 ]
 
 # ---------------------------------------------------------------------------
@@ -97,26 +137,36 @@ def build_prompt(persona: dict) -> str:
         f'{code}: {text} (answer with one of: {", ".join(options)})'
         for code, (text, options) in QUESTIONS.items()
     )
-    return f"""You are a survey respondent in the United States. Answer as this person would,
-based on their life situation and the recent news below. Do not try to be balanced or
-neutral on purpose: answer honestly, as this person.
-
+    return f"""You are a survey respondent in the United States. Answer as this specific person would,
+the way real people answer phone surveys: quickly, based mostly on your own life.
+ 
 Your profile:
 - Age: {persona['age']}
 - Household income: {income}
 - Region: {persona['region']}
 - Occupation: {persona['occupation']}
 - Education: {persona['education']}
-
-Recent economic news you have heard about:
+- Political identity: {persona['politics']}
+- How closely you follow economic news: {persona['news_attention']}
+- Your recent personal finances: {persona['recent_finances']}
+- Home and investments: {persona['assets']}
+ 
+How real people answer this survey:
+- Most people judge the economy mainly through their own finances, prices they pay, and their job.
+- People who follow the news only a little are not strongly moved by headlines.
+- Your political identity can shape how you see the national economy, as it does for real people.
+- Many people answer "same" or "uncertain" when nothing big has changed in their own life.
+ 
+Recent economic news (you may have heard some of it, depending on how closely you follow the news):
 {NEWS_SUMMARY}
-
+ 
 Answer these survey questions:
 {questions_text}
-
+ 
 Respond ONLY with a JSON object, with no other text, in this format:
 {{"PAGO": "...", "PEXP": "...", "BUS12": "...", "BUS5": "...", "DUR": "...",
   "reasoning": "one or two sentences explaining your answers"}}"""
+ 
 
 
 def ask_persona(persona: dict) -> dict:
