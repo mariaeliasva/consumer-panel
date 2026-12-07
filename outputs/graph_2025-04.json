@@ -1,0 +1,602 @@
+[
+  {
+    "age": 22,
+    "income": 28000,
+    "region": "West",
+    "occupation": "barista",
+    "education": "some college",
+    "politics": "Democrat",
+    "news_attention": "low",
+    "recent_finances": "tight but managing, got a small raise this year",
+    "assets": "renter, no investments",
+    "first_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "I got a small raise, but groceries and rent still eat most of it, so I'd say things are about the same. The tariff news and high prices make me think the next year looks rough, and I don't follow the economy closely enough to be sure about the longer term."
+    },
+    "final_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "I got a small raise, but groceries and rent still eat most of it, so I'd say things are about the same. The tariff news and high prices make me think the next year looks rough, and I don't follow the economy closely enough to be sure about the longer term."
+    },
+    "judge_score": 4,
+    "judge_issues": "The answers are mostly plausible for this profile, but the 'bad' national business and buying-conditions answers lean on tariff headlines despite the stated low news attention, and the Democrat identity is not reflected in any partisan framing of national economic outlook.",
+    "retried": false
+  },
+  {
+    "age": 27,
+    "income": 65000,
+    "region": "Northeast",
+    "occupation": "software developer",
+    "education": "bachelor's",
+    "politics": "Independent",
+    "news_attention": "high",
+    "recent_finances": "stable, saving a little each month",
+    "assets": "renter, has a 401(k)",
+    "first_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My own finances are stable and I'm still saving a bit each month, so I'm about where I was a year ago. Tariffs and recession forecasts make me expect rough times for the country in the next year, and higher prices on electronics and other goods make this a bad time to buy major household items."
+    },
+    "final_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My own finances are stable and I'm still saving a bit each month, so I'm about where I was a year ago. Tariffs and recession forecasts make me expect rough times for the country in the next year, and higher prices on electronics and other goods make this a bad time to buy major household items."
+    },
+    "judge_score": 4,
+    "judge_issues": "The answers are mostly consistent with a stable, saving, high-news-attention respondent, but BUS5 'uncertain' is a noncommittal default the respondent never explains, and the pessimism about national conditions leans on headlines more than on their own finances, which is common but not fully balanced.",
+    "retried": false
+  },
+  {
+    "age": 31,
+    "income": 42000,
+    "region": "South",
+    "occupation": "retail store manager",
+    "education": "high school",
+    "politics": "Republican",
+    "news_attention": "medium",
+    "recent_finances": "stable, nothing has really changed",
+    "assets": "renter, no investments",
+    "first_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My own finances haven't changed much, so I'd say we're about the same as last year and expect that to hold. The tariff news has me unsure about the country's direction, and I'd guess electronics and appliances will cost more, so it doesn't feel like a great time to buy big household items."
+    },
+    "final_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My own finances haven't changed much, so I'd say we're about the same as last year and expect that to hold. The tariff news has me unsure about the country's direction, and I'd guess electronics and appliances will cost more, so it doesn't feel like a great time to buy big household items."
+    },
+    "judge_score": 3,
+    "judge_issues": "The answers lean on tariff headlines for national views while ignoring how a Republican identity, and the fact that the tariffs come from a Republican-aligned administration, would likely shape those views, and the 'uncertain' answers on BUS12 and BUS5 are weakly justified by the respondent's own life.",
+    "retried": false
+  },
+  {
+    "age": 35,
+    "income": 95000,
+    "region": "Midwest",
+    "occupation": "nurse",
+    "education": "bachelor's",
+    "politics": "Independent",
+    "news_attention": "low",
+    "recent_finances": "doing well, lots of overtime this year",
+    "assets": "homeowner, has a 401(k)",
+    "first_answer": {
+      "PAGO": "better",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "uncertain",
+      "reasoning": "I've worked a lot of overtime this year, so my own money is better than last year, and I expect things to stay about the same. I don't follow economic news closely, but I've heard about tariffs and possible recession talk, so I'm not sure how the country as a whole will do."
+    },
+    "final_answer": {
+      "PAGO": "better",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "uncertain",
+      "reasoning": "I've worked a lot of overtime this year, so my own money is better than last year, and I expect things to stay about the same. I don't follow economic news closely, but I've heard about tariffs and possible recession talk, so I'm not sure how the country as a whole will do."
+    },
+    "judge_score": 4,
+    "judge_issues": "The three 'uncertain' answers are plausible for a low-attention respondent, but the answers to the business-conditions and durables questions lean on a vague default rather than a view from the respondent's own life, and a stable-income homeowner might reasonably have a view on buying major household items.",
+    "retried": false
+  },
+  {
+    "age": 38,
+    "income": 31000,
+    "region": "South",
+    "occupation": "warehouse worker",
+    "education": "high school",
+    "politics": "Republican",
+    "news_attention": "low",
+    "recent_finances": "struggling with rent and groceries",
+    "assets": "renter, no investments",
+    "first_answer": {
+      "PAGO": "worse",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "Rent and groceries cost more than they did a year ago, so I feel worse off, and I don't expect much to change in the next year. I don't follow the economy closely, so I'm not sure how the national picture will go, and with my budget stretched, now is a bad time for me to buy big things."
+    },
+    "final_answer": {
+      "PAGO": "worse",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "Rent and groceries cost more than they did a year ago, so I feel worse off, and I don't expect much to change in the next year. I don't follow the economy closely, so I'm not sure how the national picture will go, and with my budget stretched, now is a bad time for me to buy big things."
+    },
+    "judge_score": 4,
+    "judge_issues": "The answers are grounded in the respondent's own budget strain and low news attention, but as a Republican they might be somewhat more optimistic about national business conditions and expected tariff effects than these uniformly uncertain or pessimistic national answers suggest.",
+    "retried": false
+  },
+  {
+    "age": 41,
+    "income": 140000,
+    "region": "West",
+    "occupation": "marketing director",
+    "education": "master's",
+    "politics": "Democrat",
+    "news_attention": "high",
+    "recent_finances": "comfortable, but worried about layoffs at work",
+    "assets": "homeowner, stocks and 401(k)",
+    "first_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My own finances are comfortable and haven't changed much, though I'm worried about layoffs at work. Tariffs and recession forecasts make me expect bad times for the country, and I think higher prices on electronics and appliances make now a poor time to buy big household items."
+    },
+    "final_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My own finances are comfortable and haven't changed much, though I'm worried about layoffs at work. Tariffs and recession forecasts make me expect bad times for the country, and I think higher prices on electronics and appliances make now a poor time to buy big household items."
+    },
+    "judge_score": 4,
+    "judge_issues": "The 'same' answers for personal finances are plausible given comfortable finances, but the stated worry about layoffs is a mild tension with expecting no change in a year, and the national pessimism leans heavily on headlines rather than being partly tempered by the respondent's own stable situation.",
+    "retried": false
+  },
+  {
+    "age": 44,
+    "income": 52000,
+    "region": "Midwest",
+    "occupation": "truck driver",
+    "education": "high school",
+    "politics": "Republican",
+    "news_attention": "medium",
+    "recent_finances": "stable, fuel costs matter a lot to you",
+    "assets": "homeowner, no investments",
+    "first_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "uncertain",
+      "reasoning": "My own paycheck and bills have stayed about the same, though diesel prices always eat into things. The tariff news sounds like it could push prices up and hurt business, but I don't follow it closely enough to say how it'll shake out."
+    },
+    "final_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "uncertain",
+      "reasoning": "My own paycheck and bills have stayed about the same, though diesel prices always eat into things. The tariff news sounds like it could push prices up and hurt business, but I don't follow it closely enough to say how it'll shake out."
+    },
+    "judge_score": 4,
+    "judge_issues": "The national-outlook answers default to 'uncertain' even though the respondent's own reasoning leans negative on tariffs and prices, and his Republican identity is not reflected in any partisan framing, while the 'same' personal-finance answers sit a bit uneasily with his remark that diesel costs always eat into things.",
+    "retried": false
+  },
+  {
+    "age": 47,
+    "income": 78000,
+    "region": "Northeast",
+    "occupation": "public school teacher",
+    "education": "master's",
+    "politics": "Democrat",
+    "news_attention": "high",
+    "recent_finances": "stable, small yearly raise",
+    "assets": "homeowner, has a pension",
+    "first_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My own finances are steady with a small yearly raise, but grocery prices are still high and I follow the news closely, so I expect tough times for the country over the next year because of tariffs and recession warnings. Five years out is harder to call, so I'm unsure."
+    },
+    "final_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My own finances are steady with a small yearly raise, but grocery prices are still high and I follow the news closely, so I expect tough times for the country over the next year because of tariffs and recession warnings. Five years out is harder to call, so I'm unsure."
+    },
+    "judge_score": 4,
+    "judge_issues": "The national pessimism and 'bad' durable-buying answer lean heavily on tariff headlines and high grocery prices, and the response doesn't fully consider that a stable, pension-holding homeowner with a Democratic lean might weigh partisan views of the administration's economic policy more explicitly.",
+    "retried": false
+  },
+  {
+    "age": 50,
+    "income": 36000,
+    "region": "South",
+    "occupation": "home health aide",
+    "education": "high school",
+    "politics": "Democrat",
+    "news_attention": "low",
+    "recent_finances": "tight, prices keep going up",
+    "assets": "renter, no investments",
+    "first_answer": {
+      "PAGO": "worse",
+      "PEXP": "worse",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "Groceries and everyday costs keep climbing while my pay as a home health aide stays the same, so I'm behind compared to a year ago and expect that to continue. I've heard the talk about tariffs and a possible recession, which makes me think the next year looks rough, and with money this tight it's a bad time to buy big household items."
+    },
+    "final_answer": {
+      "PAGO": "worse",
+      "PEXP": "worse",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "Groceries and everyday costs keep climbing while my pay as a home health aide stays the same, so I'm behind compared to a year ago and expect that to continue. I've heard the talk about tariffs and a possible recession, which makes me think the next year looks rough, and with money this tight it's a bad time to buy big household items."
+    },
+    "judge_score": 4,
+    "judge_issues": "The answers are largely consistent with the profile, but the respondent cites tariff and recession headlines despite low news attention, and the BUS5 'uncertain' answer has no reasoning from their own life.",
+    "retried": false
+  },
+  {
+    "age": 53,
+    "income": 210000,
+    "region": "Northeast",
+    "occupation": "lawyer",
+    "education": "professional degree",
+    "politics": "Republican",
+    "news_attention": "high",
+    "recent_finances": "doing well, business is busy",
+    "assets": "homeowner, large stock portfolio",
+    "first_answer": {
+      "PAGO": "better",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "good",
+      "DUR": "uncertain",
+      "reasoning": "My practice is busy and my investments and home are doing well, so I'm better off than a year ago. The tariff fight and recession talk make the next year hard to call, but I expect the economy to work out over five years."
+    },
+    "final_answer": {
+      "PAGO": "better",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "good",
+      "DUR": "uncertain",
+      "reasoning": "My practice is busy and my investments and home are doing well, so I'm better off than a year ago. The tariff fight and recession talk make the next year hard to call, but I expect the economy to work out over five years."
+    },
+    "judge_score": 4,
+    "judge_issues": "The answers are largely consistent with his finances, but 'uncertain' on both the 12-month business outlook and the durables question looks like a default hedge: as a Republican with high news attention, he might be more optimistic about national conditions, and his strong personal finances could support a firmer view than 'uncertain'.",
+    "retried": false
+  },
+  {
+    "age": 56,
+    "income": 60000,
+    "region": "West",
+    "occupation": "electrician",
+    "education": "trade school",
+    "politics": "Independent",
+    "news_attention": "low",
+    "recent_finances": "steady work, nothing has changed",
+    "assets": "homeowner, small 401(k)",
+    "first_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My work and bills haven't changed much, so I'd say we're about the same. I don't follow the economy closely, but with all the talk about tariffs and grocery prices, I'm not sure how the next year will go, and big purchases feel expensive right now."
+    },
+    "final_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My work and bills haven't changed much, so I'd say we're about the same. I don't follow the economy closely, but with all the talk about tariffs and grocery prices, I'm not sure how the next year will go, and big purchases feel expensive right now."
+    },
+    "judge_score": 4,
+    "judge_issues": "The respondent says they don't follow the economy closely yet cites tariff talk for their uncertain national outlook and bad-time-to-buy view, a mild headline reliance that is partly offset by their own grocery and budget concerns, and 'uncertain' on the two national-outlook items is somewhat default-like.",
+    "retried": false
+  },
+  {
+    "age": 59,
+    "income": 47000,
+    "region": "Midwest",
+    "occupation": "factory supervisor",
+    "education": "high school",
+    "politics": "Republican",
+    "news_attention": "medium",
+    "recent_finances": "stable, but the plant cut some shifts",
+    "assets": "homeowner, has a 401(k)",
+    "first_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "Our bills are about the same as last year and we're still paying the mortgage fine, though the plant cut some shifts, so I'm not sure what's coming. With tariffs and prices on groceries and electronics going up, it doesn't feel like a good time to buy big household things."
+    },
+    "final_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "Our bills are about the same as last year and we're still paying the mortgage fine, though the plant cut some shifts, so I'm not sure what's coming. With tariffs and prices on groceries and electronics going up, it doesn't feel like a good time to buy big household things."
+    },
+    "judge_score": 4,
+    "judge_issues": "The answers are plausible overall, but the respondent's gloomy national outlook on tariffs and prices does not reflect the tendency of a Republican to view Republican-backed trade policy more favorably, and the 'uncertain' business answers lean on a generic default rather than the specific shift cuts they mention.",
+    "retried": false
+  },
+  {
+    "age": 62,
+    "income": 88000,
+    "region": "South",
+    "occupation": "accountant",
+    "education": "bachelor's",
+    "politics": "Republican",
+    "news_attention": "high",
+    "recent_finances": "comfortable, planning to retire soon",
+    "assets": "homeowner, stocks and 401(k)",
+    "first_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My own paycheck and retirement plans haven't changed much, though the stock swings have me watching my 401(k). With tariffs, recession talk, and businesses holding off on hiring, the near-term outlook feels unclear, and higher prices on electronics and appliances make this a poor time to buy big household items."
+    },
+    "final_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My own paycheck and retirement plans haven't changed much, though the stock swings have me watching my 401(k). With tariffs, recession talk, and businesses holding off on hiring, the near-term outlook feels unclear, and higher prices on electronics and appliances make this a poor time to buy big household items."
+    },
+    "judge_score": 3,
+    "judge_issues": "The answers are plausible for a comfortable, news-attentive 62-year-old, but the respondent ignores how Republican identity often brightens views of a Republican-government tariff policy and national economy, and the 'uncertain' answers on business conditions lean on headlines more than on his own stable finances.",
+    "retried": false
+  },
+  {
+    "age": 65,
+    "income": 30000,
+    "region": "Midwest",
+    "occupation": "retired (Social Security)",
+    "education": "high school",
+    "politics": "Democrat",
+    "news_attention": "medium",
+    "recent_finances": "fixed income, careful with spending",
+    "assets": "homeowner, no investments",
+    "first_answer": {
+      "PAGO": "worse",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "Grocery and egg prices have been hard on a fixed Social Security income, so we're worse off than last year even though nothing dramatic has happened to us. With the new tariffs and recession talk, I expect things to stay about the same for us, but the country looks likely to have bad times in the next year, and I'm not sure about the long run. Big purchases seem like a bad time to make right now."
+    },
+    "final_answer": {
+      "PAGO": "worse",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "Grocery and egg prices have been hard on a fixed Social Security income, so we're worse off than last year even though nothing dramatic has happened to us. With the new tariffs and recession talk, I expect things to stay about the same for us, but the country looks likely to have bad times in the next year, and I'm not sure about the long run. Big purchases seem like a bad time to make right now."
+    },
+    "judge_score": 4,
+    "judge_issues": "The answers are largely grounded in the respondent's fixed income and grocery costs, but the national-outlook answers (bad times next year, bad time to buy durables) lean on tariff and recession headlines without any partisan framing, even though a Democrat's views of national economic conditions usually shift with which party holds the White House, which the scenario never specifies.",
+    "retried": false
+  },
+  {
+    "age": 68,
+    "income": 72000,
+    "region": "West",
+    "occupation": "retired engineer",
+    "education": "bachelor's",
+    "politics": "Independent",
+    "news_attention": "high",
+    "recent_finances": "comfortable pension, stable",
+    "assets": "homeowner, retirement savings in stocks",
+    "first_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My pension and home are stable, so my own finances haven't changed much, but the tariff news and recession forecasts make me think the economy will be rough over the next year. I'd hold off on big purchases like appliances and electronics because tariffs will probably push those prices up."
+    },
+    "final_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My pension and home are stable, so my own finances haven't changed much, but the tariff news and recession forecasts make me think the economy will be rough over the next year. I'd hold off on big purchases like appliances and electronics because tariffs will probably push those prices up."
+    },
+    "judge_score": 4,
+    "judge_issues": "The answers are largely realistic: stable personal finances lead to 'same' ratings, while headline-driven pessimism about the national economy and durable-goods prices fits high news attention. The main weakness is that the 'uncertain' answer on BUS5 is a fairly default choice with little tied to the respondent's own life, and the reasoning reads somewhat too neatly tied to the news list.",
+    "retried": false
+  },
+  {
+    "age": 71,
+    "income": 25000,
+    "region": "South",
+    "occupation": "retired cashier",
+    "education": "high school",
+    "politics": "Republican",
+    "news_attention": "low",
+    "recent_finances": "tight, depends on Social Security",
+    "assets": "renter, no investments",
+    "first_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "uncertain",
+      "reasoning": "My own situation has not changed much, though groceries are still expensive and money is tight on Social Security. I don't follow the economic news closely, so I'm not sure where the country is headed."
+    },
+    "final_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "uncertain",
+      "reasoning": "My own situation has not changed much, though groceries are still expensive and money is tight on Social Security. I don't follow the economic news closely, so I'm not sure where the country is headed."
+    },
+    "judge_score": 4,
+    "judge_issues": "The three 'uncertain' national-outlook answers lean on low news attention without any partisan-aligned optimism or pessimism, which is a little default-like, and 'same' on personal finances sits slightly oddly with the stated 'tight' budget, though both are plausible for this profile.",
+    "retried": false
+  },
+  {
+    "age": 74,
+    "income": 110000,
+    "region": "Northeast",
+    "occupation": "retired physician",
+    "education": "professional degree",
+    "politics": "Democrat",
+    "news_attention": "high",
+    "recent_finances": "very comfortable",
+    "assets": "homeowner, large stock portfolio",
+    "first_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My own finances are comfortable and haven't changed much, though the stock market swings have me watching my portfolio. I follow the news closely and expect tariffs and recession warnings to push up prices and slow the economy, so I'm pessimistic about the next year and unsure about the next five."
+    },
+    "final_answer": {
+      "PAGO": "same",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My own finances are comfortable and haven't changed much, though the stock market swings have me watching my portfolio. I follow the news closely and expect tariffs and recession warnings to push up prices and slow the economy, so I'm pessimistic about the next year and unsure about the next five."
+    },
+    "judge_score": 4,
+    "judge_issues": "The national outlook answers (bad times, uncertain five-year view) lean heavily on headlines and do not reflect how a Democrat's party identity often shapes views of the national economy, and the 'same' personal-finance answers may understate the effect of a large stock portfolio's recent drop, though the overall pattern is plausible for this profile.",
+    "retried": false
+  },
+  {
+    "age": 25,
+    "income": 19000,
+    "region": "Northeast",
+    "occupation": "part-time student worker",
+    "education": "some college",
+    "politics": "Democrat",
+    "news_attention": "medium",
+    "recent_finances": "tight, student loans",
+    "assets": "renter, no investments",
+    "first_answer": {
+      "PAGO": "worse",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "Groceries and everything else cost more and my student loans and budget are still tight, so I feel a bit worse off. With the tariff news and talk of a recession, I expect rough times for the country in the next year, but I'm not sure about five years out."
+    },
+    "final_answer": {
+      "PAGO": "worse",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "Groceries and everything else cost more and my student loans and budget are still tight, so I feel a bit worse off. With the tariff news and talk of a recession, I expect rough times for the country in the next year, but I'm not sure about five years out."
+    },
+    "judge_score": 4,
+    "judge_issues": "The national outlook answers (bad times next year, uncertain five-year view, bad time to buy durables) lean somewhat on tariff headlines for a respondent with only medium news attention, but the reasoning ties them to personal budget strain, so this is a plausible rather than clearly unrealistic pattern.",
+    "retried": false
+  },
+  {
+    "age": 33,
+    "income": 58000,
+    "region": "West",
+    "occupation": "small business owner (restaurant)",
+    "education": "some college",
+    "politics": "Independent",
+    "news_attention": "medium",
+    "recent_finances": "sales are okay, costs went up",
+    "assets": "renter, some savings",
+    "first_answer": {
+      "PAGO": "worse",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My sales are holding up okay, but my food and supply costs keep going up, so I feel a bit worse off than last year. With the tariff news and talk of a recession, I expect things to stay about the same for me and that the country will have rough times ahead, though I'm not sure about the longer run."
+    },
+    "final_answer": {
+      "PAGO": "worse",
+      "PEXP": "same",
+      "BUS12": "bad",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "My sales are holding up okay, but my food and supply costs keep going up, so I feel a bit worse off than last year. With the tariff news and talk of a recession, I expect things to stay about the same for me and that the country will have rough times ahead, though I'm not sure about the longer run."
+    },
+    "judge_score": 4,
+    "judge_issues": "The answers are largely consistent with this profile, but the forward-looking national views (bad times ahead, durables timing) lean somewhat on the tariff and recession headlines, while the personal answers are better grounded in the respondent's rising costs and flat sales.",
+    "retried": false
+  },
+  {
+    "age": 46,
+    "income": 0,
+    "region": "South",
+    "occupation": "unemployed, looking for work",
+    "education": "high school",
+    "politics": "Republican",
+    "news_attention": "low",
+    "recent_finances": "lost job a few months ago, living on savings",
+    "assets": "renter, no investments",
+    "first_answer": {
+      "PAGO": "worse",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "I lost my job a few months ago and I'm living on savings, so I'm worse off than last year and don't have money for big purchases. I'm not sure how the country's economy will go, and I haven't followed the news closely enough to have a firm view."
+    },
+    "final_answer": {
+      "PAGO": "worse",
+      "PEXP": "same",
+      "BUS12": "uncertain",
+      "BUS5": "uncertain",
+      "DUR": "bad",
+      "reasoning": "I lost my job a few months ago and I'm living on savings, so I'm worse off than last year and don't have money for big purchases. I'm not sure how the country's economy will go, and I haven't followed the news closely enough to have a firm view."
+    },
+    "judge_score": 3,
+    "judge_issues": "The answers are mostly plausible for a low-attention unemployed renter, but a Republican respondent would likely lean toward optimism about national business conditions (BUS12/BUS5) rather than default to 'uncertain,' and 'same' for the next year is a generic pick given that savings are running down with no income.",
+    "retried": false
+  }
+]

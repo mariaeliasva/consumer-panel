@@ -9,6 +9,8 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "anthropic>=2.4.0",
+    "fastapi[standard]>=0.165.2",
+    "langgraph>=1.2.25",
     "python-dotenv>=1.2.4",
 ]
 
