@@ -130,3 +130,21 @@ Then open http://127.0.0.1:8000/docs.
 - [University of Michigan Surveys of Consumers](https://data.sca.isr.umich.edu/): real monthly index (ground truth)
 - [Census ACS PUMS](https://www.census.gov/programs-surveys/acs/microdata.html): demographic profiles for personas (next step)
 - [GDELT](https://gdeltproject.org/): dated news articles (next step)
+
+## Scaling up: 200 representative personas
+
+To check whether the method holds beyond 20 hand-written personas, `generate_personas.py` builds 200 personas whose age, region, party and income band are sampled from real U.S. shares (Census, Gallup 2024, Fed SHED 2023). Claude then fills in occupation, education and finances, and `panel_scaled.py` runs the same LangGraph panel (answer → judge → retry) on all 200.
+
+| Month | 20 personas | 200 personas | Real ICS |
+|---|---|---|---|
+| April 2025 (tuned) | 50.6 (−1.6) | 50.3 (−1.9) | 52.2 |
+| December 2024 (held-out test) | 80.8 (+6.8) | 77.6 (+3.6) | 74.0 |
+
+**Takeaway:** a larger, more representative panel cut the held-out error roughly in half, while April stayed accurate. The judge again requested 0 retries (avg ≈ 3.9/5), which confirms it checks individual realism, not population-level bias.
+
+Run it:
+```
+uv run python generate_personas.py
+uv run python panel_scaled.py 2025-04
+uv run python panel_scaled.py 2024-12
+```
