@@ -5,6 +5,8 @@
 Final project for Applied Generative AI (Columbia SPS).
 Team: Victoria Holdsworth, Sophie Hajjar, Maria Elias.
 
+**▶ Live demo:** https://claude.ai/artifact/MYcksgzJcTd6QqfAZXNgTh
+
 ## What this project does
 
 Companies are starting to use "synthetic consumers" (LLM-simulated survey respondents) for market research, but there is little evidence that they reflect real people. We build a panel of LLM-simulated consumers and test whether it tracks real U.S. consumer sentiment, measured by the University of Michigan Index of Consumer Sentiment (ICS).
